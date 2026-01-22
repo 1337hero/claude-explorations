@@ -106,6 +106,8 @@ cp skills/*.md ~/.claude/skills/
 
 Or use custom skills directory if you've configured one.
 
+**Note on customization:** The included skills are generalized starting points. Feel free to customize them to match your conversational style, tone preferences, and specific use cases. Edit the voice guidelines, format templates, or instructions to suit your needs.
+
 ### 3. Create your first living memory
 
 Choose a template from `templates/` or start from scratch:
