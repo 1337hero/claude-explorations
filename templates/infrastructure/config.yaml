@@ -1,0 +1,22 @@
+# Claude Memory Hook Configuration
+#
+# This file configures which hooks are enabled.
+# Hooks automate memory management tasks.
+
+hooks:
+  enabled: true
+  entries:
+    # Compact recovery - restores context after memory compaction
+    compact-recovery:
+      enabled: true
+      description: "Injects context reload instructions after compaction"
+
+    # Optional hooks you might add:
+    #
+    # memory-threshold:
+    #   enabled: false
+    #   description: "Warns when memory files exceed size thresholds"
+    #
+    # presence-heartbeat:
+    #   enabled: false
+    #   description: "Updates now.md with presence timestamps"

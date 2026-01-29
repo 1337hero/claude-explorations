@@ -89,6 +89,25 @@ If ambiguous, ask which memory file to update.
 
 **Don't use for every session.** Not everything needs preservation. Only save when the conversation actually moved something forward or opened something up.
 
+## Also Update Daily Log
+
+If `~/Claude/Areas/memory/` exists, also update (or create) today's daily log with a brief session summary. Daily logs capture:
+- Session time and focus
+- Key topics
+- Significant moments
+- Open threads
+
+This provides recent context without needing to read the entire living memory.
+
+## Check for MEMORY.md Updates
+
+If the session revealed anything that belongs in persistent quick-reference:
+- New facts about the user
+- Changed patterns or preferences
+- Important milestones
+
+Flag it: "MEMORY.md should be updated with [X]" or update directly if appropriate.
+
 ## Example
 
 See the living memory files in `~/Claude/memories/` for examples of proper format and voice.
