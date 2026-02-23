@@ -1,0 +1,23 @@
+db_path: "./brain.db"
+bulletin_output: "./MEMORY.md"
+bulletin:
+  model: "claude-haiku-4-5-20251001"
+  max_words: 500
+tasks:
+  decay:
+    factor: 0.95
+    exempt_types: ["identity", "relationship", "thread"]
+    importance_floor: 0.1
+    older_than_days: 30
+    emotion_intensity_floor: 4
+  prune:
+    suppressed_days: 30
+  consolidation: {}
+  reindex: {}
+embedding:
+  provider: "ollama"
+  base_url: "http://127.0.0.1:11434"
+  model: "all-minilm"
+  dimensions: 384
+  similarity_threshold: 0.85
+  merge_threshold: 0.95
